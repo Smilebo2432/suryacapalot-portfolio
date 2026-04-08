@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Akira Expanded';
+  src: url('https://fonts.cdnfonts.com/s/29578/AkiraExpanded-SuperBold.woff') format('woff');
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Monument Extended';
+  src: url('../app/components/fonts/PPMonumentExtended-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Alte Haas Grotesk';
+  src: url('https://fonts.cdnfonts.com/s/13089/AlteHaasGroteskRegular.woff') format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Alte Haas Grotesk';
+  src: url('https://fonts.cdnfonts.com/s/13089/AlteHaasGroteskBold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
